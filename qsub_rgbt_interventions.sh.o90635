@@ -1,0 +1,9 @@
+[INFO] submit dir  : /home/home0/y263357/YOLOv11-RGBT
+[INFO] stage dir   : /tmp/y263357_work/YOLOv11-RGBT_90635.ypbs0.edu.tut.ac.jp/repo
+[INFO] archive     : /home/home0/y263357/YOLOv11-RGBT/archive.zip
+[INFO] dataset root: /tmp/y263357_work/YOLOv11-RGBT_90635.ypbs0.edu.tut.ac.jp/dataset
+[INFO] result dir  : /home/home0/y263357/YOLOv11-RGBT/runs/rgbt_interventions/90635.ypbs0.edu.tut.ac.jp
+[INFO] staging repository
+[INFO] testing archive
+[WARN] no runs directory was produced in the staged repository
+[INFO] removed staged directory: /tmp/y263357_work/YOLOv11-RGBT_90635.ypbs0.edu.tut.ac.jp
